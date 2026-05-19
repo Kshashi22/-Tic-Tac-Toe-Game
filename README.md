@@ -1,58 +1,96 @@
-### Tic Tac Toe
+# Tic-Tac-Toe Game
 
----
-⚠️ DO NOT SUBMIT PRS WITH SOLUTIONS TO THIS REPO ⚠️
+A simple and interactive Tic-Tac-Toe game built using web technologies. This project allows two players to play the classic Tic-Tac-Toe game in the browser with a clean and responsive interface.
 
-### Description
+## Features
 
-Your task is to implement `TicTacToe` class
+* Two-player gameplay
+* Interactive game board
+* Win and draw detection
+* Game reset functionality
+* Responsive design
+* Simple and beginner-friendly project structure
 
-#### Methods:
+## Technologies Used
 
-##### `getCurrentPlayerSymbol()`
-should return `x` or `o`
+* HTML
+* CSS
+* JavaScript
 
-##### `nextTurn(row, col)`
-should properly update class state (change current player, update marks storage etc.)
+## Project Structure
 
-##### `isFinished()`
-should return true if game is finished (e.g. there is a winner or it is a draw)
+```bash
+Tic-Tac-Toe-Game/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
 
-##### `getWinner()`
-should return winner symbol (`x` or `o`) or null if there is no winner yet
+## How to Run the Project
 
-##### `noMoreTurns()`
-should return true if there is no more fields to place a `x` or `o`
+1. Clone the repository:
 
-##### `isDraw()`
-should return true if there is no more turns and no winner
+```bash
+git clone https://github.com/your-username/Tic-Tac-Toe-Game.git
+```
 
-##### `getFieldValue(row, col)`
-should return `matrix[row][col]` value (if any) or `null`
+2. Navigate to the project folder:
 
-### Prerequisites
-1. Install [Node.js](https://nodejs.org/en/download/)   
-2. Fork this repository: https://github.com/rolling-scopes-school/tick-tac-toe/
-3. Clone your newly created repo: https://github.com/<%your_github_username%>/tick-tac-toe/  
-4. Go to folder `tick-tac-toe`  
-5. To install all dependencies use [`npm install`](https://docs.npmjs.com/cli/install)  
-6. Run `npm test` in command line or you can run tests in browser with `npm start` and open http://localhost:8080
-7. You will see the number of passing and failing tests. 100% of passing tests is equal to 100p in score  
+```bash
+cd Tic-Tac-Toe-Game
+```
 
----
+3. Open `index.html` in your browser.
 
-### Submit to [rs app](https://app.rs.school)
-1. Open [rs app](https://app.rs.school) and login
-2. Open `RS APP` and click `Auto Test`
-3. Select your task (tick-tac-toe)
-4. Press the submit button and enjoy
+## Game Rules
 
----
+* The game is played between two players: X and O.
+* Players take turns marking empty cells.
+* The first player to align three symbols horizontally, vertically, or diagonally wins.
+* If all cells are filled and no player wins, the game ends in a draw.
 
-### Notes
-1. We recommend you to use nodejs of version 14 or lower. If you using any of features that does not supported by node v10, score won't be submitted.
-2. Please be sure that each of your test in limit of 30sec.
+## Future Improvements
 
----
+* Add AI opponent
+* Add score tracking
+* Add sound effects and animations
+* Online multiplayer support
+* Dark mode
 
-© [lesnitsky](https://github.com/lesnitsky)
+## Learning Outcomes
+
+This project helps beginners understand:
+
+* DOM manipulation
+* Event handling in JavaScript
+* Game logic implementation
+* Responsive UI design
+* Basic frontend project structure
+
+## Contributing
+
+Contributions are welcome.
+
+1. Fork the repository
+2. Create a new branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push to the branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
